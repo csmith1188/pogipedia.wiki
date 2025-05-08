@@ -8,6 +8,8 @@
 # Step By Step Guide
 ## Step 1: Add Alpha Layer
 
+
+
 ## Step 2: Ellipse Tool
 
 ## Step 3: Ctrl + I & Delete
