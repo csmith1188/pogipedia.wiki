@@ -8,7 +8,7 @@
 # Step By Step Guide
 ## Step 1: Add Alpha Layer
 
-
+![](Wiki/Images/step1)
 
 ## Step 2: Ellipse Tool
 
