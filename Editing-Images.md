@@ -16,11 +16,21 @@
 
 ![](https://github.com/csmith1188/pogipedia/blob/main/Wiki/Images/step3.png)
 
+![](https://github.com/csmith1188/pogipedia/blob/main/Wiki/Images/step4.png)
+
 ## Step 3: Ctrl + I & Delete
+
+![](https://github.com/csmith1188/pogipedia/blob/main/Wiki/Images/step5.png)
 
 ## Step 4: Image < Crop To Content
 
+![](https://github.com/csmith1188/pogipedia/blob/main/Wiki/Images/step6.png)
+
 ## Step 5: Ctrl + I & Shift + R
+
+![](https://github.com/csmith1188/pogipedia/blob/main/Wiki/Images/step7.png)
+
+![](https://github.com/csmith1188/pogipedia/blob/main/Wiki/Images/step8.png)
 
 ## Step 6: Repeat Until All Pogs In Batch Are Edited
 
