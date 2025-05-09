@@ -8,9 +8,13 @@
 # Step By Step Guide
 ## Step 1: Add Alpha Layer
 
-[[https://github.com/csmith/pogipedia/blob/main/Wiki/Images/step1.png|alt=step1]]
+![](https://github.com/csmith1188/pogipedia/blob/main/Wiki/Images/step1.png)
+
+![](https://github.com/csmith1188/pogipedia/blob/main/Wiki/Images/step2.png)
 
 ## Step 2: Ellipse Tool
+
+![](https://github.com/csmith1188/pogipedia/blob/main/Wiki/Images/step3.png)
 
 ## Step 3: Ctrl + I & Delete
 
