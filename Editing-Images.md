@@ -8,7 +8,7 @@
 # Step By Step Guide
 ## Step 1: Add Alpha Layer
 
-![](pogipedia/Wiki/Images/step1)
+[[https://github.com/csmith/pogipedia/blob/main/Wiki/Images/step1.png|alt=octocat]]
 
 ## Step 2: Ellipse Tool
 
