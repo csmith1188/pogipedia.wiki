@@ -30,10 +30,10 @@
 
 ![](https://github.com/csmith1188/pogipedia/blob/main/Wiki/Images/step7.png)
 
-![](https://github.com/csmith1188/pogipedia/blob/main/Wiki/Images/step8.png)
-
 ## Step 6: Repeat Until All Pogs In Batch Are Edited
 
 ## Step 7: File < Export All Images As...
+
+![](https://github.com/csmith1188/pogipedia/blob/main/Wiki/Images/step8.png)
 
 ## Step 8: Congratulate Yourself
